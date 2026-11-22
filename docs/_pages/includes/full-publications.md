@@ -3,6 +3,11 @@
 
   <h2 class="publication-year">2026</h2>
   <ol class="publication-list">
+    <li id="pub-inclusionmed">
+      <p class="full-pub-title"><a href="https://arxiv.org/abs/2611.21218">InclusionMed: Benchmarking AI for Inclusive Healthcare</a></p>
+      <p class="full-pub-authors">The InclusionMed Collaboration | <strong>Yuhao Shen, Core Team Member</strong></p>
+      <p class="full-pub-meta"><em>Technical Report, 2026</em><span class="full-pub-links"><a href="https://arxiv.org/pdf/2611.21218">PDF</a><a href="https://github.com/panuvi/inclusionmed">Code</a><a href="https://inclusionmed.ai/">Website</a><a href="https://ai123.com/newshub/18654">Press</a></span></p>
+    </li>
     <li id="pub-medrouter">
       <p class="full-pub-title"><a href="https://arxiv.org/abs/2609.33119">MedRouter: Demystifying Knowledge Differences Across Medical LLMs for Routing-Based Reasoning</a></p>
       <p class="full-pub-authors">Lang Cao, Binghang Lu, <strong>Yuhao Shen</strong>, Yue Guo</p>
