@@ -5,7 +5,7 @@
     <div class="profile-logo profile-logo--ant"><img src="images/experience/ant-group.png" alt="Ant Group logo"></div>
     <div class="profile-card-main">
       <div class="profile-card-title">Ant Group</div>
-      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Mentor:</span> <span class="profile-card-person"><strong><a class="profile-card-person-link" href="https://jiyuanfeng.github.io/">Dr. Yuanfeng Ji</a></strong></span></span></div>
+      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Mentor:</span> <span class="profile-card-person"><strong><a class="profile-card-person-link" href="https://junjun2016.github.io/">Dr. Junjun He</a></strong></span></span></div>
       <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Guideline-driven Medical AI and Search Agent</div>
     </div>
     <div class="profile-card-meta">
