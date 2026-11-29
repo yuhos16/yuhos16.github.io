@@ -15,8 +15,8 @@ The Chinese University of Hong Kong, Shenzhen</p>
 
 Hi there! I am currently an MPhil student in Computer Science at <a class="intro-accent-link" href="https://www.cuhk.edu.cn/en"><strong>CUHK-Shenzhen</strong></a>, advised by <a class="intro-accent-link" href="https://www.joshuachou.ink/about/"><strong>Prof. Juexiao Zhou</strong></a>. I am also a Research Intern at <a class="intro-accent-link" href="https://www.antgroup.com/en"><strong>Ant Group</strong></a>. My primary research interest lies in **AI for Healthcare**, with a long-term vision of building **trustworthy medical AI** systems. Specifically, my work focuses on three core areas:
 
-<div class="vitem"><span class="accent-bar-sm"></span><span><strong>Medical LLMs &amp; AI Agents:</strong> Advancing verifiable clinical reasoning, evidence-based decision-making, and long-horizon agentic workflows for real-world clinical decision support.</span></div>
+<div class="vitem"><span class="accent-bar-sm"></span><span><strong>Medical LLMs &amp; AI Agents:</strong> Advancing verifiable clinical reasoning, evidence-based decision-making, and long-horizon workflows for clinical support.</span></div>
 <div class="vitem"><span class="accent-bar-sm"></span><span><strong>Evaluation &amp; Benchmarks for Healthcare:</strong> Designing clinically grounded datasets, benchmarks, and evaluation frameworks to rigorously assess the safety, fairness, and reliability of medical AI.</span></div>
-<div class="vitem"><span class="accent-bar-sm"></span><span><strong>Multimodal Medical AI:</strong> Developing robust, generalizable, and interpretable deep learning and foundation models across medical imaging, EHRs, and clinical time-series for accurate diagnosis and prognosis.</span></div>
+<div class="vitem"><span class="accent-bar-sm"></span><span><strong>Multimodal Medical AI:</strong> Developing robust, generalizable, and interpretable deep learning and foundation models across medical imaging, EHRs, and time-series for diagnosis and prognosis.</span></div>
 
  
