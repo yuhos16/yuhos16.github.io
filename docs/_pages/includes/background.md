@@ -6,7 +6,7 @@
     <div class="profile-card-main">
       <div class="profile-card-title">Ant Healthcare, Ant Group</div>
       <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Mentor:</span> <span class="profile-card-person"><strong><a class="profile-card-person-link" href="https://junjun2016.github.io/">Dr. Junjun He</a></strong></span></span></div>
-      <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Medical Deep Research and Benchmarking for Medical AI</div>
+      <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Medical Deep Research and Evaluation for Healthcare AI</div>
       <div class="profile-card-detail profile-card-works"><span class="profile-card-label">Selected work:</span> <a class="profile-card-work-link" href="https://arxiv.org/abs/2611.21218">InclusionMed</a></div>
     </div>
     <div class="profile-card-meta">
