@@ -957,7 +957,7 @@ html:not(.theme-dark) .page__content a.intro-accent-link,
 html:not(.theme-dark) .page__content a.intro-accent-link:visited {
   color: $site-green;
   text-decoration: none;
-  font-style: normal;
+  font-style: italic;
   font-weight: 700;
 }
 
@@ -969,7 +969,7 @@ html:not(.theme-dark) .page__content a.intro-accent-link:hover {
 
 html:not(.theme-dark) .page__content a.intro-accent-link strong {
   color: $site-green;
-  font-style: normal;
+  font-style: italic;
   font-weight: 700;
 }
 
@@ -1012,7 +1012,7 @@ html.theme-dark .page__content a.intro-accent-link,
 html.theme-dark .page__content a.intro-accent-link:visited {
   color: $site-white;
   text-decoration: none;
-  font-style: normal;
+  font-style: italic;
   font-weight: 700;
 }
 
@@ -1024,7 +1024,7 @@ html.theme-dark .page__content a.intro-accent-link:hover {
 
 html.theme-dark .page__content a.intro-accent-link strong {
   color: $site-white;
-  font-style: normal;
+  font-style: italic;
   font-weight: 700;
 }
 
