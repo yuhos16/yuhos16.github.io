@@ -95,7 +95,10 @@
     .bio-summary { display: contents; }
     .bio-about { grid-area: about; }
     .bio-lead { grid-area: lead; align-self: end; text-box-trim: trim-end; }
-    .bio-focus { grid-area: focus; margin-top: 0.4em; }
+    .bio-focus {
+      grid-area: focus;
+      margin-block: calc(0.4em + 6px) 6px;
+    }
 
     @include breakpoint($medium){
       grid-template-columns: minmax(0, 1fr) 240px;
