@@ -4,9 +4,10 @@
   <div class="profile-card experience-card">
     <div class="profile-logo profile-logo--ant"><img src="images/experience/ant-group.png" alt="Ant Group logo"></div>
     <div class="profile-card-main">
-      <div class="profile-card-title">Ant Group</div>
+      <div class="profile-card-title">Ant Healthcare, Ant Group</div>
       <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Mentor:</span> <span class="profile-card-person"><strong><a class="profile-card-person-link" href="https://junjun2016.github.io/">Dr. Junjun He</a></strong></span></span></div>
-      <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Guideline-driven Medical AI and Search Agent</div>
+      <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Deep Research Agents and Benchmarking for Medical AI</div>
+      <div class="profile-card-detail profile-card-works"><span class="profile-card-label">Selected work:</span> <a class="profile-card-work-link" href="https://arxiv.org/abs/2611.21218">InclusionMed</a></div>
     </div>
     <div class="profile-card-meta">
       <div>Aug 2026 - Present</div>
@@ -44,7 +45,7 @@
     <div class="profile-card-main">
       <div class="profile-card-title">Xidian University</div>
       <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><strong>Prof. Chao Yang</strong></span></span></div>
-      <div class="profile-card-detail"><span class="profile-card-label">Research:</span> 3D Point-Cloud Perception</div>
+      <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Computer Vision for Industrial Inspection</div>
       <div class="profile-card-detail profile-card-works"><span class="profile-card-label">Selected work:</span> <a class="profile-card-work-link" href="https://zdhyy.ijournals.cn/zdhyy/article/abstract/20232256">3D Point Cloud Matching</a></div>
     </div>
     <div class="profile-card-meta">
