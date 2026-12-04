@@ -6,7 +6,7 @@
 - Styles: `docs/assets/css/main.scss` and `docs/_sass/`.
 - Images, including the original portrait: `docs/images/`.
 
-The portrait uses a 3:4 viewport anchored at its top-left corner, cropping the right and bottom edges. The original JPEG is unchanged.
+The portrait uses a 4:5 frame aligned to the end of the introduction. One quarter of the vertical crop comes from the top and three quarters from the bottom. The three research areas span the full text width beneath it. The original JPEG is unchanged.
 
 GitHub Pages publishes the `main` branch's `/docs` folder. Public URLs stay at the website root.
 

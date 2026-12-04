@@ -78,24 +78,48 @@
   }
 
   .bio-wrap{
-    display: flex;
-    flex-direction: column;
-    row-gap: 1em;
-    @include breakpoint($medium){
-      display: block;
-      row-gap: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(90px, 26%, 150px);
+    grid-template-areas:
+      "name name"
+      "affiliation affiliation"
+      "links links"
+      "about about"
+      "lead photo"
+      "focus focus";
+    column-gap: 1rem;
 
-      &::after{
-        content: "";
+    .name-row { grid-area: name; }
+    .bio-affiliation { grid-area: affiliation; margin: 0; }
+    .inline-links { grid-area: links; }
+    .bio-summary { display: contents; }
+    .bio-about { grid-area: about; }
+    .bio-lead { grid-area: lead; align-self: end; text-box-trim: trim-end; }
+    .bio-focus { grid-area: focus; margin-top: 0.4em; }
+
+    @include breakpoint($medium){
+      grid-template-columns: minmax(0, 1fr) 240px;
+      grid-template-areas:
+        "name photo"
+        "affiliation photo"
+        "links photo"
+        "summary photo"
+        "focus focus";
+      .bio-summary {
         display: block;
-        clear: both;
+        grid-area: summary;
+        align-self: end;
+        margin: 0;
+        text-box-trim: trim-end;
       }
+    }
+    @include breakpoint($large){
+      grid-template-columns: minmax(0, 1fr) 250px;
+      column-gap: 1.6rem;
     }
   }
 
   .bio-main{
-    order: 1;
-    flex: 1 1 auto;
     min-width: 0;
     .bio-title{ margin: 0 0 .5em; font-size: $type-size-3; background: transparent; border: 0; box-shadow: none; padding: 0; }
     input{ display: none; }
@@ -120,29 +144,25 @@
   }
 
   .bio-fixed{
-    order: 2;
+    grid-area: photo;
+    container-type: size;
+    display: grid;
+    place-items: end;
     width: 100%;
-    max-width: 250px;
-    margin: 0 auto;
-    @include breakpoint($medium){
-      float: right;
-      width: 240px;
-      max-width: none;
-      margin: .25rem 0 0 .65rem;
-    }
-    @include breakpoint($large){
-      width: 250px;
-      margin-left: 1.6rem;
-    }
+    margin: 0;
     .bio-photo{
-      aspect-ratio: 3 / 4;
+      // Fit the frame within the text row without making that row taller.
+      width: min(100%, 80cqh);
+      aspect-ratio: 4 / 5;
       overflow: hidden;
     }
     .bio-photo img{
       display: block;
       width: 125%;
       max-width: none;
-      height: auto;
+      height: 100%;
+      object-fit: cover;
+      object-position: left 25%;
       border-radius: 0;
       box-shadow: none;
     }
