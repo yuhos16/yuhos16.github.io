@@ -43,7 +43,7 @@
     <div class="profile-logo"><img src="images/experience/xidian.png" alt="Xidian University logo"></div>
     <div class="profile-card-main">
       <div class="profile-card-title">Xidian University</div>
-      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person">Prof. Chao Yang</span></span></div>
+      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Assistant</span><span class="profile-card-supervisor"><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person">Prof. Chao Yang</span></span></div>
       <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Computer Vision for Industrial Inspection</div>
       <div class="profile-card-detail profile-card-works"><span class="profile-card-label">Selected work:</span> <a class="profile-card-work-link" href="https://zdhyy.ijournals.cn/zdhyy/article/abstract/20232256">3D Point Cloud Matching</a></div>
     </div>
