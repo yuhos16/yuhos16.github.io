@@ -1,5 +1,5 @@
 <span class='anchor' id='experience'></span>
-# 💼 Experience
+<h1>Experience</h1>
 <div class="timeline-card-list">
   <div class="profile-card experience-card">
     <div class="profile-logo profile-logo--ant"><img src="images/experience/ant-group.png" alt="Ant Group logo"></div>
@@ -54,7 +54,7 @@
 </div>
 
 <span class='anchor' id='education'></span>
-# 📖 Education
+<h1>Education</h1>
 <div class="timeline-card-list">
   <div class="profile-card education-card">
     <div class="profile-logo"><img src="images/education/cuhk-shenzhen.png" alt="The Chinese University of Hong Kong, Shenzhen logo"></div>

@@ -1,5 +1,5 @@
 <section class="full-publications" aria-labelledby="full-publication-list">
-  <h1 id="full-publication-list" class="section-heading"><span>Full Publication List</span><span class="section-heading-links"><a href="#publication">Selected works</a></span></h1>
+  <h1 id="full-publication-list" class="section-heading">Full Publication List</h1>
 
   <h2 class="publication-year">2026</h2>
   <ol class="publication-list">
