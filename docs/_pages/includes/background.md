@@ -5,7 +5,7 @@
     <div class="profile-logo profile-logo--ant"><img src="images/experience/ant-group.png" alt="Ant Group logo"></div>
     <div class="profile-card-main">
       <div class="profile-card-title">Ant Healthcare, Ant Group</div>
-      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Mentor:</span> <span class="profile-card-person"><strong><a class="profile-card-person-link" href="https://junjun2016.github.io/">Dr. Junjun He</a></strong></span></span></div>
+      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Mentor:</span> <span class="profile-card-person"><a class="profile-card-person-link" href="https://junjun2016.github.io/">Dr. Junjun He</a></span></span></div>
       <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Medical Deep Research and Evaluation for Healthcare AI</div>
     </div>
     <div class="profile-card-meta">
@@ -17,7 +17,7 @@
     <div class="profile-logo"><img src="images/experience/uiuc-block-i.png" alt="University of Illinois Urbana-Champaign logo"></div>
     <div class="profile-card-main">
       <div class="profile-card-title">University of Illinois Urbana-Champaign (UIUC)</div>
-      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><strong><a class="profile-card-person-link" href="https://yueguo-50.github.io/">Prof. Yue Guo</a></strong></span></span></div>
+      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><a class="profile-card-person-link" href="https://yueguo-50.github.io/">Prof. Yue Guo</a></span></span></div>
       <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Guideline-Grounded Trustworthy Medical Reasoning</div>
       <div class="profile-card-detail profile-card-works"><span class="profile-card-label">Selected works:</span> <a class="profile-card-work-link" href="https://arxiv.org/abs/2605.26567">MedGuideX</a>, <a class="profile-card-work-link" href="https://arxiv.org/abs/2607.26160">GuideSkill</a>, <a class="profile-card-work-link" href="https://arxiv.org/abs/2609.33119">MedRouter</a></div>
     </div>
@@ -30,7 +30,7 @@
     <div class="profile-logo"><img src="images/education/cuhk-shenzhen.png" alt="The Chinese University of Hong Kong, Shenzhen logo"></div>
     <div class="profile-card-main">
       <div class="profile-card-title">The Chinese University of Hong Kong, Shenzhen</div>
-      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Assistant</span><span class="profile-card-supervisor"><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><strong><a class="profile-card-person-link" href="https://www.joshuachou.ink/about/">Prof. Juexiao Zhou</a></strong></span></span></div>
+      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Assistant</span><span class="profile-card-supervisor"><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><a class="profile-card-person-link" href="https://www.joshuachou.ink/about/">Prof. Juexiao Zhou</a></span></span></div>
       <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Multimodal LLMs &amp; Agentic Systems for Dermatology</div>
       <div class="profile-card-detail profile-card-works"><span class="profile-card-label">Selected works:</span> <a class="profile-card-work-link" href="https://arxiv.org/abs/2511.09195">DermBench</a>, <a class="profile-card-work-link" href="https://arxiv.org/abs/2511.15242">SkinGPT-R1</a>, <a class="profile-card-work-link" href="https://arxiv.org/abs/2603.26122">SkinGPT-X</a>, <a class="profile-card-work-link" href="https://arxiv.org/abs/2405.18004">SkinCaRe</a></div>
     </div>
@@ -43,7 +43,7 @@
     <div class="profile-logo"><img src="images/experience/xidian.png" alt="Xidian University logo"></div>
     <div class="profile-card-main">
       <div class="profile-card-title">Xidian University</div>
-      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><strong>Prof. Chao Yang</strong></span></span></div>
+      <div class="profile-card-detail profile-card-role"><span class="profile-card-position">Research Intern</span><span class="profile-card-supervisor"><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person">Prof. Chao Yang</span></span></div>
       <div class="profile-card-detail"><span class="profile-card-label">Research:</span> Computer Vision for Industrial Inspection</div>
       <div class="profile-card-detail profile-card-works"><span class="profile-card-label">Selected work:</span> <a class="profile-card-work-link" href="https://zdhyy.ijournals.cn/zdhyy/article/abstract/20232256">3D Point Cloud Matching</a></div>
     </div>
@@ -62,7 +62,7 @@
       <div class="profile-card-title">The Chinese University of Hong Kong, Shenzhen</div>
       <div class="profile-card-subtitle">M.Phil. in Computer Science</div>
       <div class="profile-card-detail profile-card-facts">
-        <span><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><strong><a class="profile-card-person-link" href="https://www.joshuachou.ink/about/">Prof. Juexiao Zhou</a></strong></span></span>
+        <span><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><a class="profile-card-person-link" href="https://www.joshuachou.ink/about/">Prof. Juexiao Zhou</a></span></span>
         <span>GPA: 3.6/4.0</span>
       </div>
     </div>
@@ -77,7 +77,7 @@
       <div class="profile-card-title">Hangzhou Dianzi University</div>
       <div class="profile-card-subtitle">B.Eng. in Computer Science and Technology</div>
       <div class="profile-card-detail profile-card-facts">
-        <span><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><strong><a class="profile-card-person-link" href="https://faculty.hdu.edu.cn/jsjxy/grs/main.htm">Prof. Renshu Gu</a></strong></span></span>
+        <span><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><a class="profile-card-person-link" href="https://faculty.hdu.edu.cn/jsjxy/grs/main.htm">Prof. Renshu Gu</a></span></span>
         <span>GPA: 3.8/4.0</span>
       </div>
     </div>

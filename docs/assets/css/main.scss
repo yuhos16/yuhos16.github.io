@@ -845,7 +845,7 @@ html:not(.theme-dark) .masthead-home-link { color: $site-ink; }
   margin-top: 0.16rem;
   color: $site-ink;
   font-size: 0.98em;
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.35;
 }
 
@@ -878,14 +878,27 @@ html:not(.theme-dark) .masthead-home-link { color: $site-ink; }
 }
 
 .profile-card-supervisor {
+  position: relative;
   padding-left: 0.6rem;
-  border-left: 1px solid currentColor;
+}
+
+.profile-card-supervisor::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.5lh;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 0.78em;
+  background: currentColor;
+  opacity: 0.24;
 }
 
 .profile-card-detail a.profile-card-work-link,
 .profile-card-detail a.profile-card-work-link:visited {
   color: $site-ink;
-  font-weight: 700;
+  font-style: italic;
+  font-weight: 400;
   text-decoration: none;
 }
 
@@ -923,6 +936,7 @@ html.theme-dark .profile-card-detail a.profile-card-work-link:visited {
 
 .profile-card-person {
   color: $site-ink;
+  font-weight: 400;
 }
 
 .profile-card-detail a.profile-card-person-link,
@@ -930,7 +944,7 @@ html.theme-dark .profile-card-detail a.profile-card-work-link:visited {
   color: $site-ink;
   text-decoration: none;
   font-style: normal;
-  font-weight: 700;
+  font-weight: 400;
 }
 
 .profile-card-detail a.profile-card-person-link:hover {
@@ -986,9 +1000,6 @@ html.theme-dark .profile-card-person {
 html.theme-dark .profile-card-detail a.profile-card-person-link,
 html.theme-dark .profile-card-detail a.profile-card-person-link:visited {
   color: $site-white;
-  text-decoration: none;
-  font-style: normal;
-  font-weight: 700;
 }
 
 html.theme-dark .profile-card-detail a.profile-card-person-link:hover {
@@ -1024,19 +1035,6 @@ html.theme-dark .profile-card-facts > span + span {
 .experience-card .profile-card-detail {
   margin-top: 0.35rem;
   line-height: 1.55;
-}
-
-html .experience-card .profile-card-person,
-html .experience-card .profile-card-person strong,
-html .experience-card .profile-card-detail a.profile-card-person-link {
-  font-style: normal;
-  font-weight: 700;
-}
-
-.experience-card .profile-card-works a,
-.experience-card .profile-card-works strong {
-  font-style: italic;
-  font-weight: 700;
 }
 
 html:not(.theme-dark) .experience-card .profile-card-person,
@@ -1078,7 +1076,10 @@ html:not(.theme-dark) .experience-card .profile-card-detail a.profile-card-perso
 
   .profile-card-supervisor {
     padding-left: 0;
-    border-left: 0;
+  }
+
+  .profile-card-supervisor::before {
+    display: none;
   }
 }
 
