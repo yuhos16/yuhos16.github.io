@@ -60,7 +60,7 @@
     <div class="profile-logo"><img src="images/education/cuhk-shenzhen.png" alt="The Chinese University of Hong Kong, Shenzhen logo"></div>
     <div class="profile-card-main">
       <div class="profile-card-title">The Chinese University of Hong Kong, Shenzhen</div>
-      <div class="profile-card-subtitle">MPhil in Computer Science</div>
+      <div class="profile-card-subtitle">Master of Philosophy in Computer Science</div>
       <div class="profile-card-detail profile-card-facts">
         <span><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><a class="profile-card-person-link" href="https://www.joshuachou.ink/about/">Prof. Juexiao Zhou</a></span></span>
         <span>GPA: 3.6/4.0</span>
@@ -75,7 +75,7 @@
     <div class="profile-logo"><img src="images/education/hdu.png" alt="Hangzhou Dianzi University logo"></div>
     <div class="profile-card-main">
       <div class="profile-card-title">Hangzhou Dianzi University</div>
-      <div class="profile-card-subtitle">BEng in Computer Science and Technology</div>
+      <div class="profile-card-subtitle">Bachelor of Engineering in Computer Science and Technology</div>
       <div class="profile-card-detail profile-card-facts">
         <span><span class="profile-card-label">Supervisor:</span> <span class="profile-card-person"><a class="profile-card-person-link" href="https://faculty.hdu.edu.cn/jsjxy/grs/main.htm">Prof. Renshu Gu</a></span></span>
         <span>GPA: 3.8/4.0</span>
