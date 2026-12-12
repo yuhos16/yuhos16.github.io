@@ -4,7 +4,6 @@ School of Data Science<br>
 The Chinese University of Hong Kong, Shenzhen</p>
 
 <div class="inline-links">
-  <a class="il-item" href="{{ site.author.cv }}" target="_blank" aria-label="{{ site.author.cv_label }}" title="{{ site.author.cv_label }}"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i></a>
   <a class="il-item il-item-hf" href="https://huggingface.co/yuhos16" target="_blank" aria-label="Hugging Face" title="Hugging Face"><span class="il-icon-hf" aria-hidden="true"></span></a>
   <a class="il-item" href="mailto:{{ site.author.email }}" aria-label="Email" title="Email"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
   <a class="il-item" href="https://github.com/{{ site.author.github }}" target="_blank" aria-label="GitHub" title="GitHub"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a>

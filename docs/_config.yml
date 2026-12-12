@@ -17,8 +17,6 @@ author:
   email: "yuhaoshen@link.cuhk.edu.cn"
   github: "yuhos16"
   orcid: "https://orcid.org/0009-0005-5187-6736"
-  cv: "/CV_YuhaoShen_Oct.pdf"
-  cv_label: "CV (26.10)"
 
 include:
   - _pages
