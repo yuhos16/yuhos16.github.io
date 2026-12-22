@@ -2,6 +2,7 @@
   <h1 id="news-title">News</h1>
   <div class="news-scroll" tabindex="0" role="region" aria-label="Research news">
     <ol class="news-list">
+      <li><time datetime="2026-12">2026.12</time><p>We released <a href="https://arxiv.org/abs/2612.34550">Ichnia</a>, our technical report on deep-research agents advancing from general to medical deep research.</p></li>
       <li><time datetime="2026-11">2026.11</time><p>We launched <a href="https://inclusionmed.ai/">InclusionMed</a>, an independent platform for evaluating healthcare AI. Our first index compares 22 models across 1,034 tasks. <a href="https://ai123.com/newshub/18654">Press coverage</a></p></li>
       <li><time datetime="2026-09">2026.09</time><p>Check out our latest work, <a href="https://arxiv.org/abs/2609.33119">MedRouter</a>, on combining specialist medical LLMs for clinical reasoning.</p></li>
       <li><time datetime="2026-08">2026.08</time><p>Delighted to receive the <strong class="news-accent">DYP Award</strong>!</p></li>

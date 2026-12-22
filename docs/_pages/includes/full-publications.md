@@ -3,6 +3,11 @@
 
   <h2 class="publication-year">2026</h2>
   <ol class="publication-list">
+    <li id="pub-ichnia">
+      <p class="full-pub-title"><a href="https://arxiv.org/abs/2612.34550">Ichnia: From General to Medical Deep Research</a></p>
+      <p class="full-pub-authors">The Ichnia Project Team</p>
+      <p class="full-pub-meta"><em>Technical Report, 2026</em><span class="full-pub-links"><a href="https://arxiv.org/pdf/2612.34550">PDF</a><a href="https://github.com/AQ-MedAI/Ichnia">Code</a></span></p>
+    </li>
     <li id="pub-inclusionmed">
       <p class="full-pub-title"><a href="https://arxiv.org/abs/2611.21218">InclusionMed: Benchmarking AI for Inclusive Healthcare</a></p>
       <p class="full-pub-authors">The InclusionMed Collaboration</p>
