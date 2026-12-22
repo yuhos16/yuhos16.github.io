@@ -6,7 +6,7 @@
     <li id="pub-ichnia">
       <p class="full-pub-title"><a href="https://arxiv.org/abs/2612.34550">Ichnia: From General to Medical Deep Research</a></p>
       <p class="full-pub-authors">The Ichnia Project Team</p>
-      <p class="full-pub-meta"><em>Technical Report, 2026</em><span class="full-pub-links"><a href="https://arxiv.org/pdf/2612.34550">PDF</a><a href="https://github.com/AQ-MedAI/Ichnia">Code</a></span></p>
+      <p class="full-pub-meta"><em>Technical Report, 2026</em><span class="full-pub-links"><a href="https://arxiv.org/pdf/2612.34550">PDF</a><a href="https://github.com/AQ-MedAI/Ichnia">Code</a><a href="https://huggingface.co/AQ-MedAI/Ichnia">Model</a></span></p>
     </li>
     <li id="pub-inclusionmed">
       <p class="full-pub-title"><a href="https://arxiv.org/abs/2611.21218">InclusionMed: Benchmarking AI for Inclusive Healthcare</a></p>
